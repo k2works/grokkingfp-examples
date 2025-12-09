@@ -11,3 +11,5 @@ project/metals.sbt
 .bsp
 .vscode
 src/main/scala/Playground.scala
+node_modules
+.claude

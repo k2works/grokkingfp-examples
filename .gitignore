@@ -13,3 +13,4 @@ project/metals.sbt
 src/main/scala/Playground.scala
 node_modules
 .claude
+docs/wiki
